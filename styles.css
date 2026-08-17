@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. CORPO DA PÁGINA */
+body {
+    background: url('papiro.jpg') no-repeat center center fixed;
+    background-size: cover;
+
+    /* Cor escura padrão para o texto não sumir no fundo claro */
+    color: #1a1a1a;
+
+    font-family: Arial, sans-serif;
+}
+
+/* 3. CABEÇALHO / HEADER */
+header {
+    /* Fundo levemente transparente para destacar o cabeçalho do papiro */
+    background-color: rgba(247, 223, 158, 0.6);
+
+    padding: 15px 30px;
+
+    display: flex;
+
+    /* Logo (esq), título (meio), menu (dir) */
+    justify-content: space-between;
+
+    /* Alinha os elementos no eixo Y */
+    align-items: center;
+}
+
+/* Tamanho do logo */
+.logo {
+    width: 30px;
+}
+
+/* 4. MENU DE NAVEGAÇÃO */
+nav ul {
+    /* Transforma a lista (ul) em um container flex,
+       colocando os itens lado a lado */
+    display: flex;
+
+    /* Remove as bolinhas da lista */
+    list-style: none;
+
+    /* Dá um espaçamento entre os links */
+    gap: 20px;
+}
+
+nav a {
+    /* Tira o sublinhado dos links */
+    text-decoration: none;
+
+    /* Muda a cor dos links */
+    color: #333;
+
+    /* Deixa os links em negrito */
+    font-weight: bold;
+}
+
+nav a:hover {
+    /* Muda a cor ao passar o mouse */
+    color: #8b45139c;
+}
+
+/* CONFIGURAÇÕES DO MENU DROPDOWN */
+
+/* PAI DO DROPDOWN */
+.dropdown {
+    /* Define o elemento como referência
+       para o menu com position: absolute */
+    position: relative;
+}
+
+/* FILHO: A LISTINHA QUE APARECE */
+.dropdown-menu {
+    /* Esconde a lista por padrão */
+    display: none;
+
+    /* Faz o menu flutuar sobre o restante da página */
+    position: absolute;
+
+    /* Coloca o menu exatamente abaixo do elemento pai */
+    top: 100%;
+
+    /* Alinha o lado esquerdo do menu com o elemento pai */
+    left: 0;
+
+    /* Fundo quase sólido para não misturar com o conteúdo de trás */
+    background-color: rgba(247, 223, 158, 0.842);
+
+    /* Tamanho mínimo da caixinha */
+    min-width: 150px;
+
+    /* Bordas arredondadas */
+    border-radius: 10px;
+
+    /* Sombra para dar ideia de que o menu está flutuando */
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+
+    /* Espaçamento vertical dentro do menu */
+    padding: 10px 0;
+
+    /* Coloca os deuses um embaixo do outro */
+    flex-direction: column;
+}
+
+/* Quando o mouse passa por cima do pai (.dropdown),
+   o menu aparece */
+.dropdown:hover .dropdown-menu {
+    /* Troca o display de none para flex */
+    display: flex;
+}
+
+/* AJUSTANDO OS LINKS DENTRO DA LISTINHA */
+.dropdown-menu li {
+    /* Espaçamento interno de cada item */
+    padding: 8px 20px;
+
+    /* Alinha o nome dos deuses à esquerda */
+    text-align: left;
+}
+
+.dropdown-menu a {
+    /* Tira o negrito dos links do dropdown
+       para diferenciá-los do menu principal */
+    font-weight: normal;
+}
+
+/* 5. CONTEÚDO PRINCIPAL (MAIN) */
+main {
+    /* Fundo levemente transparente para destacar
+       o conteúdo do papiro */
+    background-color: rgba(247, 223, 158, 0.6);
+
+    padding: 40px;
+
+    /*
+       margin: em cima/embaixo | direita/esquerda
+
+       O "auto" calcula automaticamente o espaço dos lados
+       e ajuda a centralizar a caixa horizontalmente.
+    */
+    margin: 40px auto;
+
+    /* Impede que a caixa fique larga demais */
+    max-width: 800px;
+
+    /* Bordas arredondadas */
+    border-radius: 10px;
+
+    /* Centraliza o texto */
+    text-align: center;
+
+    /* Sombra ao redor da caixa */
+    box-shadow: 1px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+main p {
+    /* Aumenta o espaço entre as linhas do texto */
+    line-height: 1.6;
+}
+
+/* 6. RODAPÉ (FOOTER) */
+footer {
+    padding: 20px;
+
+    /* Centraliza o texto */
+    text-align: center;
+
+    /* Deixa o texto em negrito */
+    font-weight: bold;
+}
+
+/*
+ * FONTES UTILIZADAS DURANTE O DESENVOLVIMENTO:
+ * - Stack Overflow
+ * - W3Schools
+ * - Consultas com inteligência artificial
+ *
+ * Os comentários deste arquivo também servem como
+ * anotações pessoais de estudo e aprendizado.
+ */
